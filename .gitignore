@@ -1,0 +1,28 @@
+# Maven build output
+target/
+
+# IDE settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# macOS / Windows
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Runtime uploads and local data
+uploaded_images/
+*.log
+.env
+.env.*
+!.env.example
+
+# Java artifacts
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar

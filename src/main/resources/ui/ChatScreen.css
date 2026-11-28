@@ -1,0 +1,120 @@
+/* General UI */
+.root {
+    -fx-background-color: #f2f3f5;
+    -fx-font-family: "Segue UI", "Helvetica Nee", sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* Top user info bar */
+#userLabel {
+    -fx-padding: 15px 20px;
+    -fx-font-family: "Segoe UI Semibold", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+
+}
+
+/* Left Sidebar (User List) */
+VBox {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 1px 0 0;
+}
+
+#userListView {
+    -fx-background-radius: 5;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+}
+
+#groupChatButton {
+    -fx-background-color: #1877f2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-effect: drop-shadow(gaussian, rgba(0,0,0,0.1), 5, 0.3, 0, 1);
+}
+#groupChatButton:hover {
+    -fx-background-color: #166fe5;
+}
+
+/* ScrollPane */
+#chatScrollPane {
+    -fx-background-color: transparent;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+/* Chat box with background image */
+#chatBox {
+    -fx-background-image: url("register.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;
+}
+
+
+
+/* Message input */
+#messageField {
+    -fx-background-radius: 5;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5;
+    -fx-padding: 8;
+    -fx-font-size: 14px;
+}
+
+/* Send button */
+#sendButton {
+    -fx-background-color: #00b894;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 8 16;
+}
+#sendButton:hover {
+    -fx-background-color: #00997a;
+}
+/*.user-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}*/
+
+.profile-button {
+    -fx-background-image: url("user-icon.png");
+    -fx-background-size: cover;
+    -fx-background-radius: 50%;
+    -fx-min-width: 32px;
+    -fx-min-height: 32px;
+    -fx-max-width: 32px;
+    -fx-max-height: 32px;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.news-feed-button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 6 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.news-feed-button:hover {
+    -fx-background-color: #45a049;
+}
+#headerBar {
+    -fx-background-color: linear-gradient(to right, #2b5876, #4e4376); /* Blue-Violet gradient */
+    -fx-padding: 12px 20px;
+    -fx-effect: drop-shadow(gaussian, rgba(0,0,0,0.15), 8, 0.5, 0, 2);
+    -fx-alignment: center-left;
+}
+

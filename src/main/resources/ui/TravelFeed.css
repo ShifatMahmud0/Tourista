@@ -1,0 +1,109 @@
+/* TravelFeed.css - Polished and Clean Blue Theme */
+
+/* General App Styling */
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-background-color: #e3f2fd; /* Light sky blue */
+}
+
+/* Top Bar */
+#topBar {
+    -fx-background-color: #2196f3; /* Material Blue 500 */
+    -fx-border-width: 0 0 1px 0;
+    -fx-border-color: #1976d2;
+    -fx-padding: 10px 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0.0, 0, 2);
+}
+
+#appTitle {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 3, 0.0, 0, 1);
+}
+
+/* Scroll and Post Feed Area */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.tile-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 20px;
+    -fx-hgap: 20px;
+    -fx-vgap: 20px;
+}
+
+/* Post Card Styling */
+.post-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+    -fx-padding: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0.0, 0, 3);
+}
+
+/* Post Card Elements */
+.user-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1a237e; /* Indigo */
+}
+
+.image-view {
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 5, 0.0, 0, 2);
+}
+
+.caption-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #424242;
+    -fx-padding: 8px 0 0 0;
+}
+
+/* Bottom Section - Post Input */
+#addPostSection {
+    -fx-background-color: #ffffff;
+    -fx-border-width: 1px 0 0 0;
+    -fx-border-color: #e0e0e0;
+    -fx-padding: 15px 0;
+}
+
+#inputControls {
+    -fx-spacing: 15px;
+}
+
+.text-field {
+    -fx-background-color: #e0f2f7;
+    -fx-border-color: #90caf9;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 10px;
+    -fx-prompt-text-fill: #757575;
+}
+
+.button {
+    -fx-background-color: #1e88e5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0.0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #1565c0;
+}
+
+.button:pressed {
+    -fx-background-color: #0d47a1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 3, 0.0, 0, 1);
+}

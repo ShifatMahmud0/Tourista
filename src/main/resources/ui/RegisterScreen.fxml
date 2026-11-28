@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="ui.RegisterScreenController"
+            prefWidth="600" prefHeight="500" styleClass="register-root" stylesheets="@RegisterScreen.css">
+
+    <Button fx:id="loginNavButton"
+            text="Login"
+            onAction="#handleLoginButton"
+            layoutX="520" layoutY="10"
+            styleClass="nav-login-button"/>
+
+    <VBox spacing="15" alignment="CENTER" layoutX="100" layoutY="50"
+          AnchorPane.leftAnchor="50" AnchorPane.rightAnchor="50" AnchorPane.topAnchor="30">
+        <Label text="Create Your Account" styleClass="header-label"/>
+
+        <TextField fx:id="nameField" promptText="Full Name" />
+        <TextField fx:id="emailField" promptText="Email Address" />
+        <PasswordField fx:id="passwordField" promptText="Password" />
+        <TextArea fx:id="interestsArea" promptText="Interests (comma separated)" prefRowCount="3" />
+
+        <Button text="Register" onAction="#handleRegisterAction" styleClass="register-button"/>
+        <Label fx:id="statusLabel" textFill="red"/>
+    </VBox>
+</AnchorPane>

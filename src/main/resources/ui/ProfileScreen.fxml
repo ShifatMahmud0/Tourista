@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="ui.ProfileScreenController"
+            prefWidth="600" prefHeight="500" stylesheets="@ProfileScreen.css"
+            style="-fx-background-image: url('/ui/xyz.jpg'); -fx-background-size: cover; -fx-background-position: center center;">
+
+    <Button fx:id="backButton" text="← Back"
+            layoutX="20" layoutY="20"
+            onAction="#handleBackButton"
+            styleClass="back-button"/>
+
+    <VBox alignment="TOP_CENTER" spacing="20" layoutX="50" layoutY="20"
+          AnchorPane.topAnchor="40" AnchorPane.leftAnchor="40" AnchorPane.rightAnchor="40"
+          styleClass="profile-card">
+
+        <!-- Welcome Text -->
+        <Label fx:id="welcomeLabel" text="Welcome, User!" styleClass="welcome-label"/>
+
+        <!-- Avatar -->
+        <ImageView fx:id="avatar" fitHeight="100" fitWidth="100" preserveRatio="true">
+            <image>
+                <Image url="@user-icon.png"/>
+            </image>
+        </ImageView>
+
+        <!-- Info Section -->
+        <VBox alignment="CENTER_LEFT" spacing="10" styleClass="info-section">
+            <Label fx:id="nameLabel" text="Name: John Doe" styleClass="info-label"/>
+            <Label fx:id="emailLabel" text="Email: john@example.com" styleClass="info-label"/>
+            <Label fx:id="interestsLabel" text="Interests: Hiking, Food, History" styleClass="info-label"/>
+            <Label fx:id="roleLabel" text="Role: Member" styleClass="info-label"/>
+        </VBox>
+
+        <!-- Logout Button -->
+        <Button fx:id="logoutButton" onAction="#handleLogout" text="Logout" styleClass="logout-button"/>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,68 @@
+/* ----- Root Background ----- */
+.anchor-pane {
+    -fx-background-color: linear-gradient(to bottom right, #e3f2fd, #e1bee7);
+}
+
+/* ----- Main VBox/Card Styling ----- */
+.vbox {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-padding: 30px;
+    -fx-spacing: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0.0, 0, 5);
+}
+
+/* ----- Welcome Message ----- */
+.label.welcome-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: linear-gradient(to right, #1976d2, #512da8);
+}
+
+/* ----- Avatar Styling ----- */
+.image-view {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.0, 0, 4);
+    -fx-border-color: #64b5f6;
+    -fx-border-width: 4px;
+    -fx-border-radius: 50%;
+    -fx-background-radius: 50%;
+    -fx-cursor: hand;
+}
+
+.image-view:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.0, 0, 6);
+}
+
+/* ----- Info Labels ----- */
+.label.info-label {
+    -fx-background-color: #e8eaf6;
+    -fx-text-fill: #3f51b5;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 14px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-weight: 600;
+}
+
+/* ----- Logout Button ----- */
+.button.logout-button {
+    -fx-background-color: linear-gradient(to right, #ef5350, #e53935);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30px;
+    -fx-border-radius: 30px;
+    -fx-padding: 10px 30px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 5, 0.0, 0, 3);
+}
+
+.button.logout-button:hover {
+    -fx-background-color: #c62828;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+

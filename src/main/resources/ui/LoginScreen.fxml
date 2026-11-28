@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="rootPane" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ui.LoginScreenController"
+            prefHeight="600.0" prefWidth="900.0"
+            stylesheets="@LoginScreen.css"
+            style="-fx-background-image: url('/ui/login-back.png'); -fx-background-size: cover; -fx-background-position: center;">
+
+    <StackPane layoutX="300.0" layoutY="120.0" prefWidth="320" prefHeight="360" styleClass="login-card">
+        <VBox spacing="18" alignment="CENTER">
+            <Text text="Welcome to Tourista" styleClass="app-title"/>
+            <TextField fx:id="emailField" promptText="Email" styleClass="input-field"/>
+            <PasswordField fx:id="passwordField" promptText="Password" styleClass="input-field"/>
+
+            <Button text="Login" onAction="#handleLoginButtonAction" styleClass="login-button"/>
+            <Label text="Don't have an account?" styleClass="signup-label"/>
+            <Button text="Sign Up" onAction="#handleSignupButtonAction" styleClass="signup-button"/>
+        </VBox>
+    </StackPane>
+</AnchorPane>

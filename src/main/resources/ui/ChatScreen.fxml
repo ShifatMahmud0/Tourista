@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane fx:controller="ui.ChatScreenController"
+            xmlns:fx="http://javafx.com/fxml"
+            prefWidth="800" prefHeight="600"
+            stylesheets="@ChatScreen.css">
+    <top>
+        <HBox fx:id="headerBar" spacing="10" alignment="CENTER_LEFT" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="10" right="20" bottom="10" left="20"/>
+            </padding>
+
+            <!-- Profile icon and username -->
+            <Button fx:id="profileButton" onAction="#openProfile" styleClass="profile-button"/>
+            <Label fx:id="userLabel" styleClass="user-label"/>
+
+            <!-- Spacer -->
+            <Region HBox.hgrow="ALWAYS"/>
+
+<!--            <Button fx:id="adminPanelButton" text="Admin Panel" onAction="#openAdminPanel"/>-->
+
+            <!-- News Feed button on top-right -->
+            <Button fx:id="newsFeedButton" text="Travel Feed" onAction="#openNewsFeed" styleClass="news-feed-button"/>
+        </HBox>
+    </top>
+
+
+
+    <left>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Users"/>
+            <ListView fx:id="userListView" prefWidth="150" />
+            <Button fx:id="groupChatButton" text="Group Chat"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <ScrollPane fx:id="chatScrollPane" fitToWidth="true" fitToHeight="true" VBox.vgrow="ALWAYS">
+                <VBox fx:id="chatBox" spacing="5">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10"/>
+                    </padding>
+                </VBox>
+            </ScrollPane>
+            <HBox spacing="10">
+                <TextField fx:id="messageField" HBox.hgrow="ALWAYS" promptText="Type a message..."/>
+                <Button fx:id="sendButton" text="Send"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

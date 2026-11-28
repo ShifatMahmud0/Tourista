@@ -1,0 +1,49 @@
+.register-root {
+    -fx-background-image: url("register.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-padding: 40px;
+}
+
+.nav-login-button {
+    -fx-background-color: #ffffffcc;
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+    -fx-border-color: #2e7d32;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.1), 3, 0.0, 0, 2);
+}
+.nav-login-button:hover {
+    -fx-background-color: #a5d6a7;
+}
+
+
+.header-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f4f4f;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 2, 0, 2, 2);
+}
+
+.text-field, .password-field, .text-area {
+    -fx-pref-width: 300px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-padding: 8px;
+}
+
+.register-button {
+    -fx-pref-width: 150px;
+    -fx-font-size: 16px;
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+}
+
+.register-button:hover {
+    -fx-background-color: #27ae60;
+}
